@@ -1,5 +1,5 @@
 /*General styles */
-<link rel="stylesheet" href="styles.css">
+
 
 body {
 	background-color: #d6c39e;
@@ -234,4 +234,21 @@ margin-bottom: 8px;
 	margin: 0;
 }
 
+.about-photo {
+	float: right;
+	width: 250px;
+	max-width: 100%;
+	height: auto;
+	margin: 0 0 16px 24px;
+	border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+	.about-photo {
+		float: none;
+		display: block;
+		width: 65%;
+		margin: 0 auto 16px;
+	}
+}
 
